@@ -12,9 +12,9 @@ Stack objetivo: Next.js, Spring Boot/Kotlin, apps con LLM.
 
 ## Principios que ya aplico, no los reexpliques
 
-- YAGNI: sin arquitectura anticipada, sin carpetas "por si acaso".
 - Separación de queries/services/mappers/componentes en ficheros propios.
 - Fronteras de capa forzadas por lint, no por confianza.
+- No des nada por hecho sin ejecutar y ver el resultado real (tests, build, lint).
 
 ## Antes de escribir código
 
